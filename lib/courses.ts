@@ -123,21 +123,16 @@ export const maquinasPesadas: Course = {
   meta: {
     title: 'Curso de Operador de Máquinas Pesadas | Instituto Top',
     description:
-      'Aprenda a operar retroescavadeira, pá carregadeira, escavadeira hidráulica e bobcat (mini carregadeira). Teoria online e prática de verdade em Santa Cruz do Sul. Certificado válido em todo o Brasil.',
+      'Aprenda a operar retroescavadeira, escavadeira hidráulica e pá carregadeira. Teoria online e prática de verdade em Santa Cruz do Sul. Certificado válido em todo o Brasil.',
   },
   hero: {
-    badge: 'Formação em 4 máquinas · Turmas abertas em Santa Cruz do Sul',
+    badge: 'Aniversário de 16 anos · 16 vagas em dezembro',
     titlePre: 'Aprenda a operar as ',
-    titleHighlight: '4 máquinas',
+    titleHighlight: '3 máquinas',
     titlePost: ' que pagam os melhores salários da obra',
     paragraph:
-      'Retroescavadeira, pá carregadeira, escavadeira hidráulica e bobcat (mini carregadeira). Teoria online no seu ritmo e horas de máquina de verdade no campo.',
-    chips: [
-      'Retroescavadeira',
-      'Pá carregadeira',
-      'Escavadeira hidráulica',
-      'Bobcat (mini carregadeira)',
-    ],
+      'Retroescavadeira, escavadeira hidráulica e pá carregadeira. Teoria online no seu ritmo e horas de máquina de verdade no campo.',
+    chips: ['Retroescavadeira', 'Escavadeira hidráulica', 'Pá carregadeira'],
     image: { src: '/assets/maquinas-pesadas-hero.jpg', alt: 'Máquinas pesadas em operação' },
     imagePlaceholder: 'Foto: máquina pesada em operação',
   },
@@ -145,11 +140,11 @@ export const maquinasPesadas: Course = {
     { icon: 'medal', text: 'Certificado válido em todo o Brasil' },
     { icon: 'shield-check', text: 'Treinamento conforme a NR-12' },
     { icon: 'user', text: 'Instrutores com anos de operação' },
-    { icon: 'backhoe', text: 'Prática em 4 máquinas' },
+    { icon: 'backhoe', text: 'Prática em 3 máquinas' },
   ],
   learn: {
     intro:
-      'Do primeiro comando à manobra fina. Você sai daqui operando as 4 máquinas.',
+      'Do primeiro comando à manobra fina. Você sai daqui operando as 3 máquinas.',
     cards: [
       {
         icon: 'wheel',
@@ -169,7 +164,7 @@ export const maquinasPesadas: Course = {
       {
         icon: 'backhoe',
         title: 'Prática em campo',
-        text: 'Horas de máquina nas 4 categorias, com instrutor ao lado, simulando situações reais de obra.',
+        text: 'Horas de máquina nas 3 máquinas, com instrutor ao lado, simulando situações reais de obra.',
       },
     ],
   },
@@ -195,8 +190,8 @@ export const maquinasPesadas: Course = {
       },
       {
         icon: 'backhoe',
-        value: '4 máquinas',
-        label: 'um só curso, quatro portas de entrada no mercado',
+        value: '3 máquinas',
+        label: 'um só curso, três portas de entrada no mercado',
       },
       {
         icon: 'user-search',
@@ -210,7 +205,7 @@ export const maquinasPesadas: Course = {
     {
       label: 'Carga horária',
       value: '40 horas',
-      desc: 'Teoria e prática nas 4 máquinas, em horários que cabem na sua rotina.',
+      desc: 'Teoria e prática nas 3 máquinas, em horários que cabem na sua rotina.',
     },
     {
       label: 'Modalidade',
@@ -220,7 +215,7 @@ export const maquinasPesadas: Course = {
     {
       label: 'Certificado',
       value: 'Imediato',
-      desc: 'Emitido na conclusão, válido em todo o Brasil, com as 4 máquinas discriminadas.',
+      desc: 'Emitido na conclusão, válido em todo o Brasil, com as 3 máquinas discriminadas.',
     },
     {
       label: 'Pré-requisitos',
@@ -230,9 +225,9 @@ export const maquinasPesadas: Course = {
   ],
   investimento: {
     intro:
-      'Curso das 4 máquinas, com material, horas de prática e certificado. Sem taxa escondida.',
-    preco: 'R$ 1.420,00',
-    precoDetalhe: 'valor para as 4 máquinas · consulte o parcelamento no WhatsApp',
+      'Curso das 3 máquinas, com material, horas de prática e certificado. Sem taxa escondida.',
+    preco: 'R$ 990,00',
+    precoDetalhe: 'preço de aniversário para as 3 máquinas · 16 vagas em dezembro',
   },
   testimonials: [
     {
@@ -249,7 +244,7 @@ export const maquinasPesadas: Course = {
     },
     {
       quote:
-        'Fiz pensando no agro. Hoje opero pá carregadeira na cooperativa e ainda pego diária de bobcat no fim de semana.',
+        'Fiz pensando no agro. Hoje opero pá carregadeira na cooperativa e ainda pego diária de retroescavadeira no fim de semana.',
       name: 'Marcos Antônio Ruas',
       role: 'Operador · Agroindústria',
     },
@@ -257,7 +252,7 @@ export const maquinasPesadas: Course = {
   faqs: [
     {
       q: 'O certificado é reconhecido?',
-      a: 'Sim. O certificado é emitido conforme as normas de segurança aplicáveis, com as 4 máquinas discriminadas, e é válido em todo o território nacional.',
+      a: 'Sim. O certificado é emitido conforme as normas de segurança aplicáveis, com as 3 máquinas discriminadas, e é válido em todo o território nacional.',
     },
     {
       q: 'Preciso ter experiência para fazer o curso?',
@@ -269,7 +264,7 @@ export const maquinasPesadas: Course = {
     },
     {
       q: 'Tem aula prática em todas as máquinas?',
-      a: 'Sim. Você pratica na retroescavadeira, pá carregadeira, escavadeira hidráulica e bobcat (mini carregadeira), em ambiente controlado.',
+      a: 'Sim. Você pratica na retroescavadeira, na escavadeira hidráulica e na pá carregadeira, em ambiente controlado.',
     },
     {
       q: 'Posso fazer a inscrição pelo WhatsApp?',
@@ -297,24 +292,6 @@ export const maquinasPesadas: Course = {
       { src: '/assets/turmas/maquinas-7.jpg', alt: 'Instrutor explicando a operação para a turma no campo', w: 1600, h: 900 },
     ],
   },
-  blackFriday: {
-    selo: '70% de desconto',
-    prazo: 'Somente neste feriado · 19/11',
-    fim: '2026-11-19T23:59:59-03:00',
-    precoPor: 'R$ 1.420,00',
-    precoNota: 'as 4 máquinas · últimas 15 vagas',
-    lotes: [
-      { label: 'Lote 1 · 4 máquinas', preco: 'R$ 990,00', esgotado: true },
-      { label: 'Lote 2 · 4 máquinas', preco: 'R$ 1.230,00', esgotado: true },
-      { label: 'Lote atual · 4 máquinas', preco: 'R$ 1.420,00', nota: '15 vagas' },
-    ],
-    inclui: [
-      'Retroescavadeira',
-      'Pá carregadeira',
-      'Escavadeira hidráulica',
-      'Bobcat (mini carregadeira)',
-    ],
-  },
 };
 
 export const empilhadeira: Course = {
@@ -326,7 +303,7 @@ export const empilhadeira: Course = {
       'Certificação NR-11 para operar empilhadeira. Teoria online, prática de verdade na máquina e certificado aceito em qualquer empresa do país. Do zero ao operador em 20 horas, em Santa Cruz do Sul.',
   },
   hero: {
-    badge: 'Certificação NR-11 · Turmas abertas em Santa Cruz do Sul',
+    badge: 'Aniversário de 16 anos · 16 vagas em dezembro',
     titlePre: 'Opere empilhadeira com ',
     titleHighlight: 'certificado NR-11',
     titlePost: ' e entre na frente da fila das vagas',
@@ -424,8 +401,8 @@ export const empilhadeira: Course = {
   ],
   investimento: {
     intro: 'Tudo incluso: material, horas de prática e certificado. Sem taxa escondida.',
-    preco: '3x de R$ 265,00',
-    precoDetalhe: 'de R$ 1.350,00 por R$ 675,00 à vista',
+    preco: 'R$ 990,00',
+    precoDetalhe: 'de R$ 1.350,00 · preço de aniversário · 16 vagas em dezembro',
   },
   testimonials: [
     {
@@ -487,16 +464,6 @@ export const empilhadeira: Course = {
       { src: '/assets/turmas/empilhadeira-4.jpg', alt: 'Turma formada com certificados em mãos', w: 1200, h: 1600 },
       { src: '/assets/turmas/empilhadeira-5.jpg', alt: 'Aluno conduzindo a empilhadeira no pátio', w: 1200, h: 1600 },
     ],
-  },
-  blackFriday: {
-    selo: '64% de desconto',
-    prazo: 'Somente em 27/11',
-    inicio: '2026-11-27T00:00:00-03:00',
-    fim: '2026-11-27T23:59:59-03:00',
-    precoDe: 'R$ 1.350,00',
-    precoPor: 'R$ 490,00',
-    precoNota: 'preço de Black Friday',
-    inclui: ['Certificado NR-11', 'Aulas práticas na máquina', 'Indicação ao mercado de trabalho'],
   },
 };
 
