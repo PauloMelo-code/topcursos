@@ -67,6 +67,28 @@ export default function CoursePage({ course }: { course: Course }) {
         waHref={waInfo}
       />
 
+      {/* BANNER DA CAMPANHA (clique leva à ficha) */}
+      {course.banner && (
+        <section style={{ background: '#12141A', padding: 'clamp(12px,2vw,24px) clamp(0px,2vw,20px)' }}>
+          <button
+            type="button"
+            onClick={scrollToForm}
+            aria-label={`${course.banner.alt}. Ir para a ficha de inscrição`}
+            style={{ display: 'block', width: '100%', maxWidth: 1140, margin: '0 auto', padding: 0, border: 'none', background: 'none', cursor: 'pointer' }}
+          >
+            <Image
+              src={course.banner.src}
+              alt={course.banner.alt}
+              width={course.banner.w}
+              height={course.banner.h}
+              priority
+              sizes="(max-width: 1180px) 100vw, 1140px"
+              style={{ display: 'block', width: '100%', height: 'auto', borderRadius: 'clamp(0px,1.4vw,16px)' }}
+            />
+          </button>
+        </section>
+      )}
+
       {/* HERO */}
       <section
         className="hero"

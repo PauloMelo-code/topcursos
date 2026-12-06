@@ -112,6 +112,8 @@ export interface Course {
   faqs: Faq[];
   /** Fotos reais das turmas. */
   galeria?: { kicker: string; titulo: string; fotos: Foto[] };
+  /** Banner da campanha no topo da página (clicável, leva à ficha). */
+  banner?: Foto;
   blackFriday?: BlackFriday;
 }
 
@@ -279,6 +281,12 @@ export const maquinasPesadas: Course = {
       a: 'A boa prática do mercado é fazer a reciclagem periódica (em geral a cada 1 a 2 anos, conforme a política da empresa). Avisamos você quando for a hora.',
     },
   ],
+  banner: {
+    src: '/assets/banner-aniversario.jpg',
+    alt: 'Curso de Máquinas Pesadas: retroescavadeira, escavadeira e pá carregadeira por apenas R$ 990,00. Mês de aniversário de 16 anos, 16 vagas',
+    w: 1600,
+    h: 901,
+  },
   galeria: {
     kicker: 'Fotos reais',
     titulo: 'Nossas turmas no campo',
