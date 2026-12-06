@@ -462,6 +462,12 @@ export const empilhadeira: Course = {
       a: 'A boa prática do mercado é fazer a reciclagem periódica (em geral a cada 1 a 2 anos, conforme a política da empresa). Avisamos você quando for a hora.',
     },
   ],
+  banner: {
+    src: '/assets/banner-empilhadeira.webp',
+    alt: 'Curso de Empilhadeira: de R$ 1.350,00 por apenas R$ 565,00. Mês de aniversário de 16 anos, 16 vagas',
+    w: 1448,
+    h: 1086,
+  },
   galeria: {
     kicker: 'Fotos reais',
     titulo: 'Turmas formadas na empilhadeira',

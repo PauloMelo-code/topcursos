@@ -74,7 +74,17 @@ export default function CoursePage({ course }: { course: Course }) {
             type="button"
             onClick={scrollToForm}
             aria-label={`${course.banner.alt}. Ir para a ficha de inscrição`}
-            style={{ display: 'block', width: '100%', maxWidth: 1140, margin: '0 auto', padding: 0, border: 'none', background: 'none', cursor: 'pointer' }}
+            style={{
+              display: 'block',
+              width: '100%',
+              // cabe inteiro na primeira dobra mesmo quando a arte é mais alta que 16:9
+              maxWidth: `min(1140px, calc((100svh - 120px) * ${course.banner.w / course.banner.h}))`,
+              margin: '0 auto',
+              padding: 0,
+              border: 'none',
+              background: 'none',
+              cursor: 'pointer',
+            }}
           >
             <Image
               src={course.banner.src}
