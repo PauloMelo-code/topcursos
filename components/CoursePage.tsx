@@ -837,9 +837,19 @@ export default function CoursePage({ course }: { course: Course }) {
               <PinIcon />
               Rua Érico Veríssimo, 61 - Centro, Santa Cruz do Sul - RS, 96810-471
             </span>
+            <a
+              href="https://www.instagram.com/institutotopsantacruz"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="phone-link"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: '#C9D2E0', textDecoration: 'none', fontSize: 15 }}
+            >
+              <InstagramIcon />
+              @institutotopsantacruz
+            </a>
             <div style={{ display: 'flex', gap: 12, marginTop: 6 }}>
               <a
-                href="https://www.instagram.com/topcursoscs/"
+                href="https://www.instagram.com/institutotopsantacruz"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
