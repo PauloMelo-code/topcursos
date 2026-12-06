@@ -114,6 +114,8 @@ export interface Course {
   galeria?: { kicker: string; titulo: string; fotos: Foto[] };
   /** Banner da campanha no topo da página (clicável, leva à ficha). */
   banner?: Foto;
+  /** Vídeo vertical (9:16) do curso, logo depois do topo. */
+  video?: { src: string; poster: string; titulo: string; texto: string };
   blackFriday?: BlackFriday;
 }
 
@@ -281,6 +283,12 @@ export const maquinasPesadas: Course = {
       a: 'A boa prática do mercado é fazer a reciclagem periódica (em geral a cada 1 a 2 anos, conforme a política da empresa). Avisamos você quando for a hora.',
     },
   ],
+  video: {
+    src: '/assets/videos/maquinas.mp4',
+    poster: '/assets/videos/maquinas.jpg',
+    titulo: 'Conheça as máquinas do curso',
+    texto: 'Veja de perto a retroescavadeira, a escavadeira hidráulica e a pá carregadeira.',
+  },
   banner: {
     src: '/assets/banner-aniversario.jpg',
     alt: 'Curso de Máquinas Pesadas: retroescavadeira, escavadeira e pá carregadeira por apenas R$ 990,00. Mês de aniversário de 16 anos, 16 vagas',
@@ -462,6 +470,12 @@ export const empilhadeira: Course = {
       a: 'A boa prática do mercado é fazer a reciclagem periódica (em geral a cada 1 a 2 anos, conforme a política da empresa). Avisamos você quando for a hora.',
     },
   ],
+  video: {
+    src: '/assets/videos/empilhadeira.mp4',
+    poster: '/assets/videos/empilhadeira.jpg',
+    titulo: 'Seja operador de empilhadeira',
+    texto: 'Uma das profissões que mais empregam no Vale do Rio Pardo: metalúrgicas, fumageiras, atacados e supermercados.',
+  },
   banner: {
     src: '/assets/banner-empilhadeira.webp',
     alt: 'Curso de Empilhadeira: de R$ 1.350,00 por apenas R$ 565,00. Mês de aniversário de 16 anos, 16 vagas',

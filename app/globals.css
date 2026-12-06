@@ -643,6 +643,14 @@ section[id] {
     align-items: center;
   }
 
+  /* Vídeo: a barra fixa já tem o botão de inscrição */
+  .video-cta {
+    display: none;
+  }
+  #video > div {
+    gap: 24px !important;
+  }
+
   /* Galeria: carrossel de arrastar para o lado */
   .galeria {
     flex-wrap: nowrap !important;

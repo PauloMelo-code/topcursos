@@ -8,6 +8,7 @@ import { BarraBlackFriday, CardOferta, PrecoHero, SeloBlackFriday, useOfertaAtiv
 import InscricaoForm from './InscricaoForm';
 import Cabecalho from './Cabecalho';
 import BarraMobile from './BarraMobile';
+import VideoCurso from './VideoCurso';
 import {
   CredIcon,
   FacebookIcon,
@@ -301,6 +302,9 @@ export default function CoursePage({ course }: { course: Course }) {
           ))}
         </div>
       </section>
+
+      {/* VÍDEO DO CURSO */}
+      {course.video && <VideoCurso video={course.video} onCta={scrollToForm} />}
 
       {/* O QUE VOCÊ VAI APRENDER */}
       <section id="o-curso" style={{ padding: '72px 20px', background: 'var(--bg)' }}>
