@@ -11,6 +11,10 @@ const nextConfig = {
   // Ancora o rastreamento de arquivos na raiz do projeto (evita subir para
   // diretórios pais quando há outros lockfiles na máquina).
   outputFileTracingRoot: __dirname,
+  // A página da motoniveladora virou o combo; o link antigo continua funcionando.
+  async redirects() {
+    return [{ source: '/motoniveladora', destination: '/combo-maquinas', permanent: false }];
+  },
 };
 
 export default nextConfig;

@@ -119,8 +119,6 @@ export interface Course {
   blackFriday?: BlackFriday;
 }
 
-const PRECO_DETALHE = 'ou à vista com desconto, consulte condições no WhatsApp';
-
 export const maquinasPesadas: Course = {
   slug: '',
   courseName: 'Curso de Operador de Máquinas Pesadas',
@@ -495,165 +493,92 @@ export const empilhadeira: Course = {
   },
 };
 
-export const motoniveladora: Course = {
-  slug: 'motoniveladora',
-  courseName: 'Curso de Operador de Motoniveladora',
+// Combo: herda de máquinas pesadas o que vale para os dois. Banner e vídeo ficam
+// de fora de propósito, porque falam no preço de R$ 990,00 do curso de 3 máquinas.
+export const comboMaquinas: Course = {
+  ...maquinasPesadas,
+  slug: 'combo-maquinas',
+  courseName: 'Combo de Máquinas Pesadas',
   meta: {
-    title: 'Curso de Operador de Motoniveladora | Instituto Top',
+    title: 'Combo de Máquinas Pesadas | Instituto Top',
     description:
-      'Aprenda a operar motoniveladora (patrola): nivelamento fino, abaulamento e acabamento de pista. Uma das funções mais escassas e bem pagas do setor. Curso híbrido em Santa Cruz do Sul.',
+      'Combo de Máquinas Pesadas de R$ 5.810,00 por R$ 2.680,00. Teoria online e prática de verdade em Santa Cruz do Sul. Para operadores e empresas.',
   },
   hero: {
-    badge: 'Formação especializada · Turmas abertas em Santa Cruz do Sul',
-    titlePre: 'Opere ',
-    titleHighlight: 'motoniveladora',
-    titlePost: ', a máquina mais valorizada do canteiro',
+    badge: 'Para operadores e empresas · Santa Cruz do Sul',
+    titlePre: 'Combo de ',
+    titleHighlight: 'máquinas pesadas',
+    titlePost: ' com mais de 50% de desconto',
     paragraph:
-      'Poucos sabem operar a patrola de verdade. Quem domina o nivelamento fino é disputado por construtoras, prefeituras e empresas de terraplenagem.',
-    image: { src: '/assets/motoniveladora-hero.jpeg', alt: 'Motoniveladora em operação' },
-    imagePlaceholder: 'Foto: motoniveladora em operação',
+      'A formação completa para quem quer operar mais de uma máquina e para empresas que precisam qualificar a equipe. Teoria online e horas de máquina de verdade no campo.',
+    image: maquinasPesadas.hero.image,
+    imagePlaceholder: maquinasPesadas.hero.imagePlaceholder,
   },
-  credibility: [
-    { icon: 'medal', text: 'Certificado válido em todo o Brasil' },
-    { icon: 'shield-check', text: 'Treinamento conforme a NR-12' },
-    { icon: 'user', text: 'Instrutores com anos de operação' },
-    { icon: 'bulldozer', text: 'Horas de máquina de verdade' },
-  ],
+  credibility: [...maquinasPesadas.credibility.slice(0, 3), { icon: 'backhoe', text: 'Prática em várias máquinas' }],
   learn: {
-    intro:
-      'Do primeiro comando ao acabamento fino de pista. A patrola exige técnica, e é isso que você vai dominar.',
+    intro: 'Do primeiro comando à manobra fina, com a mesma técnica em todas as máquinas do combo.',
     cards: [
+      ...maquinasPesadas.learn.cards.slice(0, 3),
       {
-        icon: 'wheel',
-        title: 'Operação e nivelamento',
-        text: 'Comandos da lâmina, ângulos de corte, nivelamento de pista, abaulamento e acabamento fino.',
-      },
-      {
-        icon: 'clipboard',
-        title: 'Inspeção do equipamento',
-        text: 'Checklist diário, sistema hidráulico, círculo e lâmina, lubrificação e quando não operar a máquina.',
-      },
-      {
-        icon: 'gavel',
-        title: 'Legislação e normas',
-        text: 'NR-12 e segurança no canteiro, sinalização, responsabilidades do operador e documentação.',
-      },
-      {
-        icon: 'bulldozer',
+        icon: 'backhoe',
         title: 'Prática em campo',
-        text: 'Horas de patrola com instrutor ao lado, simulando serviços reais de estrada e canteiro.',
+        text: 'Horas de máquina com instrutor ao lado, simulando situações reais de obra.',
       },
     ],
   },
   market: {
-    kicker: 'Mercado de trabalho',
-    titlePre: 'O operador de patrola ',
-    titleHighlight: 'dita o ritmo da obra',
-    titlePost: '',
-    paragraph:
-      'Toda estrada, loteamento e pátio passa pela motoniveladora. É uma das funções mais escassas do setor, e por isso uma das mais bem pagas.',
-    sectors: [
-      'Estradas e rodovias',
-      'Terraplenagem',
-      'Prefeituras e obras públicas',
-      'Mineração',
-      'Agronegócio',
-    ],
+    ...maquinasPesadas.market,
     stats: [
+      maquinasPesadas.market.stats[0],
       {
-        icon: 'cash',
-        value: 'R$ 3.500 a R$ 6.000',
-        label: 'média para patroleiros experientes, fora diárias e horas extras',
+        icon: 'backhoe',
+        value: 'Várias máquinas',
+        label: 'um só combo, mais portas de entrada no mercado',
       },
-      {
-        icon: 'user-search',
-        value: 'Profissão escassa',
-        label: 'poucos operadores dominam o nivelamento fino, e o mercado sabe disso',
-      },
-      {
-        icon: 'trending-up',
-        value: 'Porta de entrada',
-        label:
-          'quem opera patrola assume as frentes de serviço mais importantes e negocia melhor o próprio salário',
-      },
+      maquinasPesadas.market.stats[2],
     ],
   },
   steps: [
     {
       label: 'Carga horária',
-      value: '40 horas',
-      desc: 'Teoria e prática na patrola, em horários que cabem na sua rotina.',
+      value: 'Sob consulta',
+      desc: 'Teoria e prática conforme as máquinas do combo. Consulte no WhatsApp.',
     },
-    {
-      label: 'Modalidade',
-      value: 'Híbrido',
-      desc: 'Teoria online no seu ritmo e prática presencial em Santa Cruz do Sul.',
-    },
+    maquinasPesadas.steps[1],
     {
       label: 'Certificado',
       value: 'Imediato',
-      desc: 'Emitido na conclusão, válido em todo o Brasil.',
+      desc: 'Emitido na conclusão, válido em todo o Brasil, com as máquinas discriminadas.',
     },
-    {
-      label: 'Pré-requisitos',
-      value: '18 anos +',
-      desc: 'Documento com foto e saber ler e escrever. Não precisa de experiência.',
-    },
+    maquinasPesadas.steps[3],
   ],
   investimento: {
-    intro: 'Tudo incluso: material, horas de prática e certificado. Sem taxa escondida.',
-    preco: '12x de R$ 189,00',
-    precoDetalhe: PRECO_DETALHE,
+    intro: 'Combo completo, com material, horas de prática e certificado. Sem taxa escondida.',
+    preco: 'R$ 2.680,00',
+    precoDetalhe: 'de R$ 5.810,00 · mais de 50% de desconto',
   },
-  testimonials: [
-    {
-      quote:
-        'Já operava retroescavadeira, mas a patrola era outro nível. Depois do curso assumi a frente de nivelamento e o salário acompanhou.',
-      name: 'Gilberto Ramos',
-      role: 'Patroleiro · Terraplenagem',
-    },
-    {
-      quote:
-        'A prefeitura da minha cidade vivia sem operador de patrola. Fiz o curso, passei no processo seletivo e hoje cuido das estradas do interior.',
-      name: 'Nelson Petry',
-      role: 'Operador · Obras públicas',
-    },
-    {
-      quote:
-        'O instrutor ensina o segredo do acabamento fino, coisa que só quem passou anos na máquina sabe. Valeu cada hora de prática.',
-      name: 'Adriano Weber',
-      role: 'Patroleiro · Construção pesada',
-    },
-  ],
+  testimonials: [],
   faqs: [
     {
+      q: 'Quais máquinas fazem parte do combo?',
+      a: 'Chame a gente no WhatsApp que enviamos a lista completa das máquinas e as datas das próximas turmas.',
+    },
+    {
+      q: 'Minha empresa pode contratar o combo para a equipe?',
+      a: 'Pode. Fale com a gente no WhatsApp e informe quantos operadores quer qualificar.',
+    },
+    {
       q: 'O certificado é reconhecido?',
-      a: 'Sim. O certificado é emitido conforme as normas de segurança aplicáveis e válido em todo o território nacional, aceito por construtoras, prefeituras e empresas de terraplenagem.',
+      a: 'Sim. O certificado é emitido conforme as normas de segurança aplicáveis, com as máquinas discriminadas, e é válido em todo o território nacional.',
     },
-    {
-      q: 'Preciso ter experiência para fazer o curso?',
-      a: 'Não. O curso começa do zero: você aprende toda a teoria e pratica na máquina com acompanhamento do instrutor. Quem já opera outra máquina evolui ainda mais rápido.',
-    },
-    {
-      q: 'Quanto tempo dura o curso?',
-      a: 'O curso é no formato híbrido: teoria online no seu ritmo e prática presencial em Santa Cruz do Sul. Consulte a carga horária da próxima turma pelo WhatsApp.',
-    },
-    {
-      q: 'Tem aula prática de verdade?',
-      a: 'Sim. Você pratica na motoniveladora com o instrutor ao lado, simulando serviços reais de nivelamento, abaulamento e acabamento de pista.',
-    },
-    {
-      q: 'Preciso de CNH?',
-      a: 'Para operar dentro de canteiros e áreas privadas, o certificado de treinamento é suficiente. A CNH só é exigida quando a máquina circula por vias públicas.',
-    },
-    {
-      q: 'O certificado tem validade?',
-      a: 'A boa prática do mercado é fazer a reciclagem periódica (em geral a cada 1 a 2 anos, conforme a política da empresa). Avisamos você quando for a hora.',
-    },
+    maquinasPesadas.faqs[1],
+    ...maquinasPesadas.faqs.slice(4),
   ],
+  video: undefined,
+  banner: undefined,
 };
 
 /** Nomes de todos os cursos, para o campo "Nome do curso" da ficha. */
-export const NOMES_DOS_CURSOS = [maquinasPesadas, empilhadeira, motoniveladora].map(
+export const NOMES_DOS_CURSOS = [maquinasPesadas, empilhadeira, comboMaquinas].map(
   (c) => c.courseName,
 );

@@ -649,6 +649,7 @@ export default function CoursePage({ course }: { course: Course }) {
       )}
 
       {/* DEPOIMENTOS */}
+      {course.testimonials.length > 0 && (
       <section style={{ padding: '72px 20px', background: 'var(--bg-alt)' }}>
         <div style={{ maxWidth: 1140, margin: '0 auto' }}>
           <h2
@@ -727,6 +728,7 @@ export default function CoursePage({ course }: { course: Course }) {
           </div>
         </div>
       </section>
+      )}
 
       {/* FAQ */}
       <section id="duvidas" style={{ padding: '72px 20px', background: 'var(--bg)' }}>
