@@ -417,8 +417,9 @@ export const empilhadeira: Course = {
   ],
   investimento: {
     intro: 'Tudo incluso: material, horas de prática e certificado. Sem taxa escondida.',
-    preco: 'R$ 565,00',
-    precoDetalhe: 'de R$ 1.350,00 · preço de aniversário · 16 vagas em dezembro',
+    preco: 'Matrícula R$ 150,00',
+    precoDetalhe:
+      'Pague somente a matrícula e reserve sua vaga com 30% de desconto.',
   },
   testimonials: [
     {
