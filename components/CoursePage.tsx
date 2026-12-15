@@ -849,10 +849,12 @@ export default function CoursePage({ course }: { course: Course }) {
               <PhoneIcon />
               (51) 99562-2999
             </a>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 15 }}>
-              <PinIcon />
-              Rua Érico Veríssimo, 61 - Centro, Santa Cruz do Sul - RS, 96810-471
-            </span>
+            {!course.semEndereco && (
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 15 }}>
+                <PinIcon />
+                Rua Érico Veríssimo, 61 - Centro, Santa Cruz do Sul - RS, 96810-471
+              </span>
+            )}
             <a
               href="https://www.instagram.com/institutotopsantacruz"
               target="_blank"

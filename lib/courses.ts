@@ -114,6 +114,8 @@ export interface Course {
   galeria?: { kicker: string; titulo: string; fotos: Foto[] };
   /** Banner da campanha no topo da página (clicável, leva à ficha). */
   banner?: Foto;
+  /** Esconde o endereço no rodapé. */
+  semEndereco?: boolean;
   /** Vídeo vertical (9:16) do curso, logo depois do topo. */
   video?: { src: string; poster: string; titulo: string; texto: string };
   blackFriday?: BlackFriday;
@@ -502,13 +504,13 @@ export const comboMaquinas: Course = {
   meta: {
     title: 'Combo de Máquinas Pesadas | Instituto Top',
     description:
-      'Combo de Máquinas Pesadas de R$ 5.810,00 por R$ 2.680,00. Teoria online e prática de verdade em Santa Cruz do Sul. Para operadores e empresas.',
+      'Combo de Máquinas Pesadas: pague somente a matrícula de R$ 250,00 e reserve sua vaga com 50% de desconto. Teoria online e prática de verdade em Santa Cruz do Sul.',
   },
   hero: {
     badge: 'Para operadores e empresas · Santa Cruz do Sul',
     titlePre: 'Combo de ',
     titleHighlight: 'máquinas pesadas',
-    titlePost: ' com mais de 50% de desconto',
+    titlePost: ' com 50% de desconto',
     paragraph:
       'A formação completa para quem quer operar mais de uma máquina e para empresas que precisam qualificar a equipe. Teoria online e horas de máquina de verdade no campo.',
     image: maquinasPesadas.hero.image,
@@ -554,9 +556,10 @@ export const comboMaquinas: Course = {
   ],
   investimento: {
     intro: 'Combo completo, com material, horas de prática e certificado. Sem taxa escondida.',
-    preco: 'R$ 2.680,00',
-    precoDetalhe: 'de R$ 5.810,00 · mais de 50% de desconto',
+    preco: 'Matrícula R$ 250,00',
+    precoDetalhe: 'Pague somente a matrícula e reserve sua vaga com 50% de desconto nas condições Visa, Master e Elo.',
   },
+  semEndereco: true,
   testimonials: [],
   faqs: [
     {
