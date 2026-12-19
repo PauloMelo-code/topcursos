@@ -477,12 +477,6 @@ export const empilhadeira: Course = {
     titulo: 'Seja operador de empilhadeira',
     texto: 'Uma das profissões que mais empregam no Vale do Rio Pardo: metalúrgicas, fumageiras, atacados e supermercados.',
   },
-  banner: {
-    src: '/assets/banner-empilhadeira.webp',
-    alt: 'Curso de Empilhadeira: de R$ 1.350,00 por apenas R$ 565,00. Mês de aniversário de 16 anos, 16 vagas',
-    w: 1448,
-    h: 1086,
-  },
   galeria: {
     kicker: 'Fotos reais',
     titulo: 'Turmas formadas na empilhadeira',
